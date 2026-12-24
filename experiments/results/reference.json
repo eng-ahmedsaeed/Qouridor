@@ -1,0 +1,8 @@
+{
+  "moves": 1000,
+  "walls": 1000,
+  "distances": 1000,
+  "pawns_adjacent": 359,
+  "wall_answers": 124092,
+  "positions": 1000
+}

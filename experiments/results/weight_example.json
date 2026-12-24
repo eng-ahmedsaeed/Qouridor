@@ -1,0 +1,638 @@
+[
+ {
+  "seed": 2,
+  "turn": 0,
+  "changed": "walls 30",
+  "default_moves": [
+   [
+    "e9v"
+   ],
+   18
+  ],
+  "changed_moves": [
+   [
+    "e2"
+   ],
+   11
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "h9h",
+   "a8h",
+   "d8h",
+   "b6h",
+   "c3h",
+   "f3v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   9,
+   9
+  ]
+ },
+ {
+  "seed": 7,
+  "turn": 0,
+  "changed": "walls 30",
+  "default_moves": [
+   [
+    "e9v"
+   ],
+   18
+  ],
+  "changed_moves": [
+   [
+    "e2",
+    "f1"
+   ],
+   10
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "d9h",
+   "b7h",
+   "d3h",
+   "h8v",
+   "e6v",
+   "c2v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   9,
+   9
+  ]
+ },
+ {
+  "seed": 8,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2"
+   ],
+   10
+  ],
+  "changed_moves": [
+   [
+    "d8h"
+   ],
+   20
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "f8h",
+   "a6h",
+   "g4h",
+   "h3h",
+   "f6v",
+   "h2v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   8,
+   8
+  ]
+ },
+ {
+  "seed": 9,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2"
+   ],
+   10
+  ],
+  "changed_moves": [
+   [
+    "e9h",
+    "d9h",
+    "d8h"
+   ],
+   10
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "h8h",
+   "h7h",
+   "a5h",
+   "f4h",
+   "e8v",
+   "d3v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   8,
+   8
+  ]
+ },
+ {
+  "seed": 10,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "d2"
+   ],
+   31
+  ],
+  "changed_moves": [
+   [
+    "d9h"
+   ],
+   20
+  ],
+  "pawns": [
+   "d1",
+   "e9"
+  ],
+  "walls": [
+   "f9h",
+   "e6h",
+   "g3h",
+   "a9v",
+   "a7v"
+  ],
+  "walls_left": [
+   8,
+   7
+  ],
+  "distances": [
+   8,
+   9
+  ]
+ },
+ {
+  "seed": 17,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2",
+    "d1"
+   ],
+   10
+  ],
+  "changed_moves": [
+   [
+    "b5h"
+   ],
+   11
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "d7h",
+   "d5h",
+   "f5h",
+   "a3h",
+   "g5v",
+   "h5v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   10,
+   10
+  ]
+ },
+ {
+  "seed": 18,
+  "turn": 0,
+  "changed": "walls 30",
+  "default_moves": [
+   [
+    "d9v"
+   ],
+   26
+  ],
+  "changed_moves": [
+   [
+    "e2",
+    "d1"
+   ],
+   10
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "e8h",
+   "h6h",
+   "d4h",
+   "g4h",
+   "f2h",
+   "a6v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   10,
+   10
+  ]
+ },
+ {
+  "seed": 19,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2",
+    "f1"
+   ],
+   0
+  ],
+  "changed_moves": [
+   [
+    "e9h"
+   ],
+   11
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "a8h",
+   "c6h",
+   "f6h",
+   "d3h",
+   "a2h",
+   "d9v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   10,
+   9
+  ]
+ },
+ {
+  "seed": 20,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2"
+   ],
+   10
+  ],
+  "changed_moves": [
+   [
+    "e9h"
+   ],
+   10
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "b8h",
+   "g6h",
+   "d5h",
+   "g7v",
+   "b6v",
+   "a2v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   9,
+   9
+  ]
+ },
+ {
+  "seed": 22,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "d1"
+   ],
+   -9
+  ],
+  "changed_moves": [
+   [
+    "d9v",
+    "c9v"
+   ],
+   -10
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "a9h",
+   "h7h",
+   "a5h",
+   "d2h",
+   "f2h",
+   "d7v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   10,
+   10
+  ]
+ },
+ {
+  "seed": 25,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2"
+   ],
+   -2
+  ],
+  "changed_moves": [
+   [
+    "d9h"
+   ],
+   10
+  ],
+  "pawns": [
+   "e1",
+   "d9"
+  ],
+  "walls": [
+   "f6v",
+   "c5v",
+   "b3v",
+   "g3v",
+   "d2v"
+  ],
+  "walls_left": [
+   7,
+   8
+  ],
+  "distances": [
+   8,
+   8
+  ]
+ },
+ {
+  "seed": 26,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2",
+    "f1"
+   ],
+   19
+  ],
+  "changed_moves": [
+   [
+    "f9v"
+   ],
+   21
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "e9h",
+   "a3h",
+   "d3h",
+   "b2h",
+   "e8v",
+   "b7v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   10,
+   10
+  ]
+ },
+ {
+  "seed": 29,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2"
+   ],
+   10
+  ],
+  "changed_moves": [
+   [
+    "e9h"
+   ],
+   11
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "a7h",
+   "g5h",
+   "e8v",
+   "c7v",
+   "a6v",
+   "d3v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   8,
+   8
+  ]
+ },
+ {
+  "seed": 30,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2"
+   ],
+   11
+  ],
+  "changed_moves": [
+   [
+    "d9v"
+   ],
+   20
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "e9h",
+   "g6h",
+   "h9v",
+   "d7v",
+   "e6v",
+   "f3v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   9,
+   9
+  ]
+ },
+ {
+  "seed": 35,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2"
+   ],
+   10
+  ],
+  "changed_moves": [
+   [
+    "d8h"
+   ],
+   11
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "f8h",
+   "g4h",
+   "c7v",
+   "b5v",
+   "h5v",
+   "h2v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   8,
+   8
+  ]
+ },
+ {
+  "seed": 38,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2",
+    "d1"
+   ],
+   0
+  ],
+  "changed_moves": [
+   [
+    "d9h"
+   ],
+   10
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "f9h",
+   "c8h",
+   "e3h",
+   "h6v",
+   "c5v",
+   "a4v"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   10,
+   9
+  ]
+ },
+ {
+  "seed": 39,
+  "turn": 0,
+  "changed": "walls 0",
+  "default_moves": [
+   [
+    "e2"
+   ],
+   -1
+  ],
+  "changed_moves": [
+   [
+    "e9h"
+   ],
+   1
+  ],
+  "pawns": [
+   "e1",
+   "e9"
+  ],
+  "walls": [
+   "a9h",
+   "h7h",
+   "g6h",
+   "a5h",
+   "c3h",
+   "e3h"
+  ],
+  "walls_left": [
+   7,
+   7
+  ],
+  "distances": [
+   11,
+   10
+  ]
+ }
+]
