@@ -1,0 +1,1 @@
+"""Computer players. They use the engine and know nothing about the interface."""
