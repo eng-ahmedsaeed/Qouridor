@@ -1,0 +1,66 @@
+{
+  "games": 100,
+  "depth": 3,
+  "base": {
+    "path": 10,
+    "walls": 12,
+    "exits": 1,
+    "race": 40
+  },
+  "trials": {
+    "walls 9": {
+      "weights": {
+        "path": 10,
+        "walls": 9,
+        "exits": 1,
+        "race": 40
+      },
+      "points": 33.0
+    },
+    "walls 15": {
+      "weights": {
+        "path": 10,
+        "walls": 15,
+        "exits": 1,
+        "race": 40
+      },
+      "points": 51.0
+    },
+    "walls 20": {
+      "weights": {
+        "path": 10,
+        "walls": 20,
+        "exits": 1,
+        "race": 40
+      },
+      "points": 43.0
+    },
+    "walls 30": {
+      "weights": {
+        "path": 10,
+        "walls": 30,
+        "exits": 1,
+        "race": 40
+      },
+      "points": 31.0
+    },
+    "exits 3": {
+      "weights": {
+        "path": 10,
+        "walls": 12,
+        "exits": 3,
+        "race": 40
+      },
+      "points": 42.0
+    },
+    "race 0": {
+      "weights": {
+        "path": 10,
+        "walls": 12,
+        "exits": 1,
+        "race": 0
+      },
+      "points": 47.0
+    }
+  }
+}
